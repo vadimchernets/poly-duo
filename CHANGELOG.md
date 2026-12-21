@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added — Poly Duo A (Gmail drafts)
+- Route A: two of your AIs work on one task through Gmail drafts — TASK, A, B, FINAL under one run ID. A1 (default) Claude → ChatGPT → Claude, A2 ChatGPT → Claude → ChatGPT, A3 any two AIs you name. Three steps: START in the first AI, SECOND in a fresh chat of the second, FINISH back in the first; Create mode by default, Check mode for facts.
+- One START command in README, guides and TXT (EN/RU); the first AI hands out SECOND and FINISH. An offline helper page (EN/RU) gives all three commands for A1/A2/A3, starts from an existing draft, resumes a run by ID and offers read-only viewing and comparison. Every command comes from one prompt engine; CI rebuilds and tests it.
+- If the second AI shows its answer instead of saving it, the answer pasted under FINISH counts as B.
+- Route B — the signed Shortcut and the Android engine — is unchanged.
+
 ## [1.0.11] — 2026-11-24 — Duo 6.11 (built-in number duo 17)
 
 Signed Duo files for 12 languages in `releases/` (SHA256SUMS), built from 495dc69 (branch duo-search, merged into main)

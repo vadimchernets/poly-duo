@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><title>Poly Duo</title>
+<style>
+:root{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:#252b27;background:#f3f2ed;line-height:1.5;--green:#174b3c;--muted:#626e65;--line:#d8dcd4;--paper:#fffefa}*{box-sizing:border-box}body{margin:0}header{max-width:760px;margin:auto;padding:22px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:16px}a{color:var(--green);text-underline-offset:3px}button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b08036;outline-offset:3px}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800;letter-spacing:-1px}.mark{display:inline-grid;place-items:center;width:40px;height:40px;background:var(--green);border-radius:13px;color:white;letter-spacing:-5px;padding-right:5px;font-size:29px;font-weight:800}.langs{display:flex;gap:4px}.langs button,.plain{background:transparent;border:0;color:var(--green);padding:10px;min-height:44px;border-radius:8px}.langs button[aria-pressed=true]{background:#e2e9de;font-weight:700}main{max-width:760px;margin:auto;padding:8px 22px 30px}.routes{display:flex;gap:5px;background:#e7e8e0;padding:5px;border:1px solid #dbded5;border-radius:15px;margin-bottom:18px}.routes button{flex:1;border:0;border-radius:10px;background:transparent;color:var(--muted);font-weight:650;min-height:44px;padding:9px}.routes button[aria-selected=true]{background:white;color:var(--green);box-shadow:0 1px 4px #202e2415}.hero h1{font-size:clamp(28px,5.8vw,42px);line-height:1.13;letter-spacing:-1.5px;margin:0 0 10px}.hero p{color:var(--muted);max-width:50ch;margin:0 0 16px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:15px;gap:7px}.steps button{min-width:0;text-align:left;background:#e8eae3;border:1px solid transparent;border-radius:13px;padding:11px;color:#475249;display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:59px}.steps button[aria-current=step]{background:#e1ece4;border-color:#8da795;color:var(--green)}.steps strong{font-size:13px;overflow-wrap:anywhere}.num{font-size:12px;font-weight:800;border-radius:50%;width:23px;height:23px;display:grid;place-items:center;background:#cdd8cb;flex:none}.steps button[aria-current=step] .num{background:var(--green);color:white}.card{background:var(--paper);border:1px solid #dedfd7;border-radius:22px;padding:clamp(18px,4vw,29px);box-shadow:0 7px 22px #2f36260b}.card h2{font-size:23px;line-height:1.2;letter-spacing:-.55px;margin:0 0 8px}.card p{margin:0 0 15px;color:var(--muted);font-size:15px}.sources{display:flex;gap:2px;flex-wrap:nowrap;margin-bottom:10px}.sources button{border:1px solid transparent;padding:8px;background:transparent;min-height:44px;color:var(--green);border-radius:9px;font-size:13px;white-space:nowrap}.sources button[aria-pressed=true]{background:#edf1ea;border-color:#d5dfd1;font-weight:650}label{display:block;font-size:14px;font-weight:700;margin:12px 0 5px}textarea,input,select{width:100%;background:white;color:#242c26;border:1px solid #b9c3b7;border-radius:11px;padding:12px;min-height:46px}textarea{resize:vertical;min-height:76px}textarea::placeholder,input::placeholder{color:#777e76}details{margin:14px 0}summary{color:var(--green);font-weight:650;cursor:pointer;padding:10px 0;min-height:44px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.primary{width:100%;background:var(--green);border:1px solid var(--green);color:white;border-radius:13px;padding:14px 16px;min-height:54px;font-weight:750;box-shadow:0 3px 0 #103328}.primary:active{transform:translateY(1px)}.secondary{border:1px solid var(--line);color:var(--green);background:white;padding:11px 14px;border-radius:11px;min-height:44px;font-weight:650}.controls{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:16px}.small{font-size:13px;color:var(--muted)}.status{font-size:14px;color:var(--green);margin-top:12px;overflow-wrap:anywhere}.status.error{color:#a33d2b}.run{background:#eef1ea;border-radius:11px;padding:11px 13px;margin:14px 0;font-size:13px;overflow-wrap:anywhere}.run code{font-weight:700}.help{margin-top:16px;border-top:1px solid var(--line)}.help p{font-size:14px;color:var(--muted)}.help a,.help button{margin:4px 8px 4px 0;display:inline-block;min-height:44px;padding:11px 0}.help button{padding:9px 12px}.foot{font-size:12px;color:var(--muted);margin-top:14px;max-width:65ch}.links{display:flex;flex-direction:column;gap:10px}.links a{display:block;border:1px solid var(--line);border-radius:11px;padding:12px 16px;font-weight:700}.hide,[hidden]{display:none!important}#preview{min-height:170px;font-size:13px}#noScript pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#eef1ea;color:#242c26;border-radius:11px;padding:12px;user-select:all;-webkit-user-select:all}#manualCopy{margin-top:12px}@media(max-width:380px){header{padding-inline:14px}main{padding-inline:14px}.card{padding:16px}.sources button{font-size:12px;padding:8px 6px}.steps strong{font-size:12px}.pair{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media(prefers-color-scheme:dark){:root{color:#e9eee7;background:#18211d;--green:#b8dec6;--muted:#aebbb1;--line:#46574d;--paper:#222d27}.mark,.primary{background:#b8dec6;color:#153b2c}.primary{border-color:#b8dec6;box-shadow:0 3px 0 #769c86}.routes,.steps button,.run{background:#2b3a31;border-color:#46574d;color:#d5e2d8}.routes button[aria-selected=true],.langs button[aria-pressed=true],.sources button[aria-pressed=true],.steps button[aria-current=step]{background:#405b4b;color:#e0f3e6;border-color:#759884}.num{background:#4a6755;color:#fff}.steps button[aria-current=step] .num{background:#b8dec6;color:#153b2c}.card{border-color:#46574d;box-shadow:none}textarea,input,select,.secondary{background:#18231e;color:#e7eee9;border-color:#687d6e}textarea::placeholder,input::placeholder{color:#abb9af}.status.error{color:#ffad98}}
+</style></head><body>
+<header><div class="brand"><span class="mark" aria-hidden="true">••</span>Poly Duo</div><div class="langs" aria-label="Interface language"><button id="en" aria-pressed="true">EN</button><button id="ru" aria-pressed="false">RU</button></div></header>
+<main>
+<nav class="routes" role="tablist" aria-label="Poly Duo"><button id="routeA" role="tab" aria-selected="true" aria-controls="panelA">__T_routeA__</button><button id="routeB" role="tab" aria-selected="false" aria-controls="panelB">__T_routeB__</button></nav>
+<section id="panelA" role="tabpanel" aria-labelledby="routeA">
+<div class="hero"><h1 id="title">__T_title__</h1><p id="intro">__T_intro__</p></div>
+<div class="steps" id="steps"><button id="s1" aria-current="step"><span class="num">1</span><strong id="stepName1">Claude</strong></button><button id="s2" disabled><span class="num">2</span><strong id="stepName2">ChatGPT</strong></button><button id="s3" disabled><span class="num">3</span><strong id="stepName3">Claude</strong></button></div>
+<section class="card" aria-labelledby="stepTitle">
+<h2 id="stepTitle" tabindex="-1">__T_start__</h2><p id="stepText">__T_step1__</p>
+<div id="noScript"><p>__T_noScript__</p><pre>__START_EN__</pre></div>
+<div id="setup">
+<div class="sources" role="group"><button id="new" aria-pressed="true">__T_new__</button><button id="existing" aria-pressed="false">__T_existing__</button><button id="resume" aria-pressed="false">__T_resume__</button></div>
+<div id="taskGroup"><label id="taskLabel" for="task">__T_taskLabel__</label><textarea id="task" rows="2"></textarea><p id="draftHint" hidden></p></div>
+<div id="resumeGroup" hidden><label id="resumeLabel" for="runInput"></label><input id="runInput" placeholder="PD-A-XXXXXXXX" autocapitalize="characters" spellcheck="false"><p id="resumeHint"></p></div>
+<details id="optionsBox"><summary id="options"></summary><label id="variantLabel" for="variant"></label><select id="variant"><option value="A1">A1 · Claude → ChatGPT → Claude</option><option value="A2">A2 · ChatGPT → Claude → ChatGPT</option><option id="a3Option" value="A3">A3 · Custom pair</option></select>
+<div id="custom" class="pair" hidden><div><label id="aLabel" for="a"></label><input id="a" list="models" maxlength="60"></div><div><label id="bLabel" for="b"></label><input id="b" list="models" maxlength="60"></div><datalist id="models"><option value="Claude"><option value="ChatGPT"><option value="Gemini"><option value="Grok"><option value="Meta AI"><option value="DeepSeek"><option value="Qwen"><option value="Perplexity"><option value="Mistral"></datalist></div>
+<div class="pair"><div><label id="modeLabel" for="mode"></label><select id="mode"><option id="create" value="CREATE"></option><option id="check" value="CHECK"></option></select></div><div><label id="languageLabel" for="answerLang"></label><select id="answerLang"><option value="en">English</option><option value="ru">Русский</option></select></div></div></details>
+</div>
+<div id="runBox" class="run" hidden><div><span id="code"></span> · <code id="runCode"></code></div><span id="locked"></span></div>
+<button id="copy" class="primary">__T_copy__</button><div id="status" class="status" role="status" aria-live="polite"></div>
+<div id="manualCopy" hidden><label for="preview" id="manualLabel"></label><textarea id="preview" readonly></textarea></div>
+<div class="controls" id="navigation" hidden><button id="back" class="secondary" hidden></button><button id="next" class="secondary"></button></div>
+</section>
+<div id="runActions" hidden class="controls"><button id="newRun" class="plain"></button><button id="onlyTask" class="plain"></button></div>
+<details class="help" id="help"><summary id="manual"></summary><p id="manualText"></p><a id="gmail" href="https://mail.google.com/mail/#drafts" target="_blank" rel="noopener noreferrer"></a><div id="readBothBox" hidden><p id="readBoth"></p><button id="view" class="secondary"></button><button id="compare" class="secondary"></button></div><p id="privacy"></p></details>
+<details class="help"><summary id="knowledge"></summary><a id="repo" href="https://github.com/vadimchernets/poly-duo" target="_blank" rel="noopener noreferrer"></a></details>
+</section>
+<section id="panelB" role="tabpanel" aria-labelledby="routeB" hidden><div class="card"><h2 id="bTitle"></h2><p id="bIntro"></p><div class="links"><a id="iphone" href="https://www.icloud.com/shortcuts/64b0d9d3c5b9442a8a7cc7c8c5df6625" target="_blank" rel="noopener noreferrer"></a><a id="android" href="https://play.google.com/store/apps/details?id=ai.polyhelper.a1" target="_blank" rel="noopener noreferrer"></a><a id="website" href="https://polyhelper.ai/duo/" target="_blank" rel="noopener noreferrer"></a></div></div></section>
+</main><script>
+const UI=__UI__, PROMPTS=__PROMPTS__;
+__ENGINE__
+const $=id=>document.getElementById(id);
+let locale=(navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en';
+let source='text', session=null, step=1, route='A', answerManual=false, inputs={text:'',draft:''};
+const stageNames=['START','SECOND','FINISH'];
+function pair(){const v=$('variant').value;return presets[v]||[$('a').value.trim(),$('b').value.trim()];}
+function fmt(s,name){return s.replace('{name}',name);}
+function status(key,error=false){$('status').textContent=key?UI[locale][key]:'';$('status').className='status'+(error?' error':'');}
+function setSource(s){if(session||source===s)return;if(source!=='resume')inputs[source]=$('task').value;source=s;if(source!=='resume')$('task').value=inputs[source];else $('optionsBox').open=true;status('');render();}
+function setRoute(r){route=r;render();}
+function render(){
+ const t=UI[locale];document.documentElement.lang=locale;
+ for(const key of ['title','intro','routeA','routeB','new','existing','resume','draftHint','resumeLabel','resumeHint','options','create','check','code','locked','manualLabel','back','next','newRun','onlyTask','manual','manualText','gmail','readBoth','view','compare','privacy','knowledge','repo','bTitle','bIntro','iphone','android','website']) $(key).textContent=t[key];
+ for(const k of ['variant','a','b','mode','language']) $(k+'Label').textContent=t[k];
+ $('a3Option').textContent='A3 · '+t.customPair;
+ $('en').setAttribute('aria-pressed',String(locale==='en'));$('ru').setAttribute('aria-pressed',String(locale==='ru'));
+ $('routeA').setAttribute('aria-selected',String(route==='A'));$('routeB').setAttribute('aria-selected',String(route==='B'));$('panelA').hidden=route!=='A';$('panelB').hidden=route!=='B';
+ for(const [id,s] of [['new','text'],['existing','draft'],['resume','resume']]) $(id).setAttribute('aria-pressed',String(source===s));
+ $('setup').hidden=!!session;$('taskGroup').hidden=source==='resume';$('resumeGroup').hidden=source!=='resume';$('custom').hidden=$('variant').value!=='A3';$('taskLabel').textContent=source==='draft'?t.draftLabel:t.taskLabel;$('task').placeholder=source==='draft'?t.draftLabel:t.placeholder;$('draftHint').hidden=source!=='draft';
+ const [a,b]=session?[session.a,session.b]:pair(), names=[a||t.first,b||t.secondAI,a||t.first];
+ for(let i=1;i<=3;i++){const el=$('s'+i);el.disabled=!session&&i!==1;el.setAttribute('aria-current',i===step?'step':'false');$('stepName'+i).textContent=names[i-1];}
+ $('stepTitle').textContent=session?.source==='resume'&&step===1?t.startResume:fmt(t[['start','second','finish'][step-1]],names[step-1]);
+ $('stepText').textContent=source==='resume'&&!session?t.stepResume:session?.source==='resume'&&step===1?t.resumeStart:fmt(t['step'+step],names[step-1]);
+ $('copy').textContent=source==='resume'&&!session?t.resumeButton:fmt(t.copy,names[step-1]);$('runBox').hidden=!session;$('runCode').textContent=session?.id||'';
+ $('navigation').hidden=!session;$('back').hidden=step===1;$('next').hidden=step===3;
+ $('runActions').hidden=!session;$('onlyTask').hidden=!session||session.source!=='text'||step!==2;$('readBothBox').hidden=!session||step!==3;
+ $('iphone').href=locale==='ru'?'https://www.icloud.com/shortcuts/253dd14afce4487a9ce38be949c93db6':'https://www.icloud.com/shortcuts/64b0d9d3c5b9442a8a7cc7c8c5df6625';
+}
+function switchLang(l){locale=l;if(!session&&!answerManual)$('answerLang').value=l;status('');$('manualCopy').hidden=true;render();}
+function gotoStep(n){if(!session)return;step=n;status('');$('manualCopy').hidden=true;render();$('stepTitle').focus();}
+function begin(){
+ const [a,b]=pair(),variant=$('variant').value;
+ if(!validPair(variant,a,b)){status('errorPair',true);return false;}
+ const task=$('task').value;
+ if(source!=='resume'&&!task.trim()){status('errorTask',true);$('task').focus();return false;}
+ let id;
+ if(source==='resume'){id=$('runInput').value.trim().toUpperCase();if(!validID(id)){status('errorID',true);return false;}}
+ else{try{id=randomID();}catch(e){status('errorCrypto',true);return false;}}
+ session=Object.freeze({id,variant,a,b,mode:$('mode').value,language:$('answerLang').value,task:source==='resume'?'':task,source});
+ if(source==='resume')step=2;
+ render();return true;
+}
+async function copyText(value, key='copied'){
+ $('manualCopy').hidden=true;
+ try{if(!navigator.clipboard?.writeText)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(value);status(key);}
+ catch(e){$('manualCopy').hidden=false;$('preview').value=value;$('preview').focus();$('preview').select();status('copyFailed');}
+}
+async function copyCurrent(){if(!session){if(!begin())return;if(source==='resume')return;}await copyText(prompt(session,stageNames[step-1],locale));}
+function reset(){
+ if(!confirm(UI[locale].newConfirm))return;
+ session=null;step=1;source='text';inputs={text:'',draft:''};$('runInput').value='';$('task').value='';$('manualCopy').hidden=true;status('');render();$('task').focus();
+}
+for(const l of ['en','ru'])$(l).addEventListener('click',()=>switchLang(l));
+$('routeA').addEventListener('click',()=>setRoute('A'));$('routeB').addEventListener('click',()=>setRoute('B'));
+for(const [id,s] of [['new','text'],['existing','draft'],['resume','resume']])$(id).addEventListener('click',()=>setSource(s));
+for(let i=1;i<=3;i++)$('s'+i).addEventListener('click',()=>gotoStep(i));
+$('variant').addEventListener('change',render);$('a').addEventListener('input',render);$('b').addEventListener('input',render);
+$('answerLang').addEventListener('change',()=>{answerManual=true;});
+$('copy').addEventListener('click',copyCurrent);$('back').addEventListener('click',()=>gotoStep(step-1));$('next').addEventListener('click',()=>gotoStep(step+1));
+$('newRun').addEventListener('click',reset);$('onlyTask').addEventListener('click',()=>session?.source==='text'&&copyText(session.task,'copyTask'));
+$('view').addEventListener('click',()=>session&&copyText(prompt(session,'VIEW',locale)));$('compare').addEventListener('click',()=>session&&copyText(prompt(session,'COMPARE',locale)));
+$('noScript').hidden=true;$('answerLang').value=locale;render();
+</script></body></html>

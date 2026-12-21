@@ -2,6 +2,12 @@
 
 Everything else here is addressed to a person with an iPhone. This file is not.
 
+## Route A: a person asks to work together through Gmail
+
+If the user asks for Poly Duo A, Gmail, or the new shared-drafts path, follow [Gmail route A](docs/gmail-duo.md) ([Russian](docs/gmail-duo.ru.md)) and the full [AI protocol](gmail-duo/protocol.en.md) ([RU](gmail-duo/protocol.ru.md)). If they supplied the protocol in chat, use it. START means the first assistant, SECOND the second, FINISH the first after both contributions exist. Default A1: Claude → ChatGPT → Claude. A2: ChatGPT → Claude → ChatGPT. A3: the person names two distinct compatible assistants in order; the first starts and finishes. The letters A/B inside draft subjects denote participant roles, not route A/B. Preserve the selected variant and pair throughout the run; never silently change an existing run. Do not silently switch to B, invent the other assistant's response, or send email. Use the exact run ID and draft subjects, independent contributions, and user-approved official connectors only. If the role or task is ambiguous, ask a short question. If the guide is unavailable use the pasted protocol or return clear manual steps rather than pretending access.
+
+## Route B: the iPhone Shortcut (everything below)
+
 ## What this product is, in one paragraph
 
 Poly for iPhone asks two AI assistants the same question, has them check each other, and hands the
