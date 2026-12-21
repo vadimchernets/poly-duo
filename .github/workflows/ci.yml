@@ -11,3 +11,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: python3 tools/verify.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python3 tools/build_gmail_duo.py && git diff --exit-code -- README.md docs/gmail-duo.html docs/gmail-duo.md docs/gmail-duo.ru.md docs/gmail-duo-commands.en.txt docs/gmail-duo-commands.ru.txt
+      - run: node --test tests/test_gmail_duo_helper.cjs
